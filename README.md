@@ -1,6 +1,6 @@
-**DevOps Analyst at Globo**
+**DevOps Analyst and Tech Lead at Globo**
 
-**Data Engineer**
+**Platform Engineer**
 
 **Linkedin:** https://www.linkedin.com/in/felipe-cabral25/
 
